@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # MathOverflow 514297 (Lean 4.37.1)
 
 Standalone, zero-import Lean `4.37.1` formalization targeting `google-deepmind/formal-conjectures#12823` (MathOverflow 514297: `x^4 + 3*y^4 = z^4 + t^4` in positive integers).
